@@ -4,6 +4,23 @@ Find creators by content and rank by estimated views. 按视频内容找达人�
 
 [中文接口说明](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api)
 
+## 抖音星图达人搜索 · Find creators by topic
+
+找做徒步测评的创作者，先按内容搜“户外 徒步”。如果结果为空，先保留“徒步”一个词，再逐步加粉丝量条件。已知昵称时用 `nickname`。空结果和请求失败要分开处理，检查费用后再决定是否重试。
+
+Use content search for a topic and nickname search for a known account. Start with one page, review relevance and only then narrow the follower range. Each new search can incur a charge.
+
+API 参数示例 · Example parameters for `douyin.xingtu.creators.search`
+
+```json
+{
+  "query": "户外 徒步",
+  "search_type": "content"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/answers/douyin-xingtu-api/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme)
+
 ## 本地运行 · Offline demo
 
 Python 3.9+ · No key or installation required. All demo records are synthetic.
