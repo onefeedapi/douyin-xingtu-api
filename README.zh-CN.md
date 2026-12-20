@@ -1,0 +1,37 @@
+# 抖音星图达人搜索 API 与候选人筛选
+
+[English](README.en.md) · [OneFeedAPI](README.md)
+
+脚本用内容匹配查找达人。做汽车测评选人时，先用一个短词看样本，再逐步增加限定。样例 002 的预期播放量为 1,500，粉丝数缺失，不能据此计算粉丝观看率。
+
+## 示例与结果核对
+
+在仓库根目录运行。
+```sh
+python3 report.py
+```
+以下是 [样例输入](sample.json) 中的第一条记录。
+```json
+{
+  "id": "001",
+  "name": "示例甲",
+  "ext": {}
+}
+```
+脚本计算结果节选
+```json
+{
+  "creator": "002",
+  "name": "示例乙",
+  "followers": null,
+  "expected_views": 1500
+}
+```
+
+## 相关接口与参数
+
+- [抖音星图达人搜索](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=reference_zh)
+
+仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=guide_zh)
