@@ -1,8 +1,18 @@
-# 抖音星图达人搜索 API 与候选人筛选 · Douyin Xingtu creator search API and shortlisting
+# 抖音星图达人搜索与 CPM 筛选 · Douyin Xingtu creator search and CPM filters
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_en)
+
+## [按粉丝数和预期 CPM 筛选抖音星图达人](examples/workflow/README.zh-CN.md)
+
+[Shortlist Douyin Xingtu creators by followers and CPM](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
+
+离线示例，无需密钥。Run offline with Python 3.9+.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 Find creators by content and rank by estimated views. 按视频内容找达人，按预期播放量从高到低排列。保留星图 ID，预估值不能保证实际投放效果。
 

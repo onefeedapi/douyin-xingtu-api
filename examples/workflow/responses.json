@@ -1,0 +1,86 @@
+[
+  {
+    "data": {
+      "items": [
+        {
+          "id": "001",
+          "name": "示例001",
+          "metrics": {
+            "followers": 23000
+          },
+          "ext": {
+            "cpm_integrated": 46,
+            "expected_views": 4500,
+            "median_views_30d": 3100
+          }
+        },
+        {
+          "id": "002",
+          "name": "示例002",
+          "metrics": {
+            "followers": 23000
+          },
+          "ext": {
+            "cpm_integrated": null,
+            "expected_views": 4500,
+            "median_views_30d": 3100
+          }
+        }
+      ]
+    },
+    "page": {
+      "has_more": true,
+      "next_cursor": "sample-page-two"
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:00:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.004"
+      }
+    }
+  },
+  {
+    "data": {
+      "items": [
+        {
+          "id": "001",
+          "name": "示例001",
+          "metrics": {
+            "followers": 23000
+          },
+          "ext": {
+            "cpm_integrated": 46,
+            "expected_views": 4500,
+            "median_views_30d": 3100
+          }
+        },
+        {
+          "id": "003",
+          "name": "示例003",
+          "metrics": {
+            "followers": 23000
+          },
+          "ext": {
+            "cpm_integrated": 39,
+            "expected_views": 4500,
+            "median_views_30d": 3100
+          }
+        }
+      ]
+    },
+    "page": {
+      "has_more": false,
+      "next_cursor": null
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:01:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.004"
+      }
+    }
+  }
+]

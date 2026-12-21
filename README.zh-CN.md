@@ -1,6 +1,14 @@
-# 抖音星图达人搜索 API 与候选人筛选
+# 抖音星图达人搜索与 CPM 筛选
 
 [English](README.en.md) · [OneFeedAPI](README.md)
+
+## [按粉丝数和预期 CPM 筛选抖音星图达人](examples/workflow/README.zh-CN.md)
+
+户外装备品牌想找测评作者，可以先用内容关键词搜索，再要求至少 1 万粉丝、植入视频预期千次播放成本不超过 50 元。把这三个条件分别填入 `query`、`followers_min`、`cpm_max`。CPM 用人民币，接口预算用美元。
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 脚本用内容匹配查找达人。做汽车测评选人时，先用一个短词看样本，再逐步增加限定。样例 002 的预期播放量为 1,500，粉丝数缺失，不能据此计算粉丝观看率。
 

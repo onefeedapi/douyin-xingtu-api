@@ -1,6 +1,14 @@
-# Douyin Xingtu creator search API and shortlisting
+# Douyin Xingtu creator search and CPM filters
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+## [Shortlist Douyin Xingtu creators by followers and CPM](examples/workflow/README.md)
+
+For an outdoor gear campaign, search video content with `query`, then set `followers_min` to 10000 and `cpm_max` to 50. The integrated placement ceiling is in CNY per thousand estimated views. The API budget is in USD.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 The script searches by content. For a car review shortlist, begin with one topic and narrow it after checking the first page. Creator 002 has 1,500 expected views but no follower count. Leave follower-based ratios blank.
 
