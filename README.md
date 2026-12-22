@@ -2,6 +2,11 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+付 2400 元投放费和 300 元授权费，每单贡献 41 元，需要至少 66 单保本。以 11000 次播放为参考，门槛为 0.60%。用[离线脚本](https://github.com/onefeedapi/creator-desk/blob/main/check.py)替换为自己的数据。
+
+A CNY 2,400 placement plus 300 in rights at 41 contribution per order requires 66 orders, or 0.60% of 11,000 views. Recalculate with your own figures in the [offline script](https://github.com/onefeedapi/creator-desk/blob/main/check.py).
+
+
 ### [应该用预估播放量还是近期中位数？](https://onefeedapi.com/zh/answers/douyin-xingtu-api/?utm_source=github&utm_medium=readme&utm_campaign=douyin-xingtu-api)
 
 样例 001 和 003 都有 2.3 万粉丝，CPM 分别为 46 元和 39 元。把上限从 50 降至 40，只剩 003。两者近期播放中位数都是 3100，按预估 4500 安排投放会多算 1400 次。

@@ -2,6 +2,9 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+A CNY 2,400 placement plus 300 in rights at 41 contribution per order requires 66 orders, or 0.60% of 11,000 views. Recalculate with your own figures in the [offline script](https://github.com/onefeedapi/creator-desk/blob/main/check.py).
+
+
 ### [Which view estimate belongs in a campaign plan?](https://onefeedapi.com/answers/douyin-xingtu-api/?utm_source=github&utm_medium=readme&utm_campaign=douyin-xingtu-api)
 
 The sample creators each have 23,000 followers. Lower the CPM ceiling from CNY 50 to 40 and only 003 qualifies at 39. Each median is 3,100 views. Using the 4,500 forecast adds 1,400 views to each plan.
