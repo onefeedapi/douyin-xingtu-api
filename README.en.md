@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+### [Which view estimate belongs in a campaign plan?](https://onefeedapi.com/answers/douyin-xingtu-api/?utm_source=github&utm_medium=readme&utm_campaign=douyin-xingtu-api)
+
+The sample creators each have 23,000 followers. Lower the CPM ceiling from CNY 50 to 40 and only 003 qualifies at 39. Each median is 3,100 views. Using the 4,500 forecast adds 1,400 views to each plan.
+
 ## [Shortlist Douyin Xingtu creators by followers and CPM](examples/workflow/README.md)
 
 For an outdoor gear campaign, search video content with `query`, then set `followers_min` to 10000 and `cpm_max` to 50. The integrated placement ceiling is in CNY per thousand estimated views. The API budget is in USD.
