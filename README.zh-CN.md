@@ -9,6 +9,49 @@
 
 样例 001 和 003 都有 2.3 万粉丝，CPM 分别为 46 元和 39 元。把上限从 50 降至 40，只剩 003。两者近期播放中位数都是 3100，按预估 4500 安排投放会多算 1400 次。
 
+<!-- task-install -->
+
+## 达人报价能否覆盖授权费？
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/xingtu-rate-card)
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-rate-card
+```
+
+只用下列报价。预算 5000 元，甲报价 4600 元另收 600 元授权费，乙报价 4900 元含相同授权。列出总成本和预算余额。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[抖音星图达人粉丝画像匹配](https://github.com/onefeedapi/skills/tree/main/xingtu-audience-fit)
+
+`npx skills add onefeedapi/skills --skill xingtu-audience-fit`
+
+[抖音星图达人内容匹配](https://github.com/onefeedapi/skills/tree/main/xingtu-content-fit)
+
+`npx skills add onefeedapi/skills --skill xingtu-content-fit`
+
+[星图达人关键词与商单匹配](https://github.com/onefeedapi/skills/tree/main/xingtu-brief-vocabulary)
+
+`npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
+
+[抖音星图带货表现解读](https://github.com/onefeedapi/skills/tree/main/xingtu-commerce-report)
+
+`npx skills add onefeedapi/skills --skill xingtu-commerce-report`
+
+[抖音星图视频完播率复盘](https://github.com/onefeedapi/skills/tree/main/xingtu-completion-audit)
+
+`npx skills add onefeedapi/skills --skill xingtu-completion-audit`
+
+[星图投放保本测算](https://github.com/onefeedapi/creator-desk/tree/main/sponsor-break-even)
+
+`npx skills add onefeedapi/creator-desk --skill sponsor-break-even`
+
+</details>
+
+<!-- /task-install -->
+
 ## [按粉丝数和预期 CPM 筛选抖音星图达人](examples/workflow/README.zh-CN.md)
 
 户外装备品牌想找测评作者，可以先用内容关键词搜索，再要求至少 1 万粉丝、植入视频预期千次播放成本不超过 50 元。把这三个条件分别填入 `query`、`followers_min`、`cpm_max`。CPM 用人民币，接口预算用美元。

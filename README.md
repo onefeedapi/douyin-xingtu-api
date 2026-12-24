@@ -17,6 +17,51 @@ The sample creators each have 23,000 followers. Lower the CPM ceiling from CNY 5
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_zh&capability=douyin.xingtu.creators.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_en&capability=douyin.xingtu.creators.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=readme_en)
 
+<!-- task-install -->
+
+## 达人报价能否覆盖授权费？ · Check the cost of usage rights
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/xingtu-rate-card)
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-rate-card
+```
+
+只用下列报价。预算 5000 元，甲报价 4600 元另收 600 元授权费，乙报价 4900 元含相同授权。列出总成本和预算余额。
+
+Compare equal rights within a CNY 5,000 budget. A charges 4,600 plus 600 for rights. B includes rights at 4,900. A exceeds budget by 200 and B leaves 100.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[抖音星图达人粉丝画像匹配 · xingtu-audience-fit](https://github.com/onefeedapi/skills/tree/main/xingtu-audience-fit)
+
+`npx skills add onefeedapi/skills --skill xingtu-audience-fit`
+
+[抖音星图达人内容匹配 · xingtu-content-fit](https://github.com/onefeedapi/skills/tree/main/xingtu-content-fit)
+
+`npx skills add onefeedapi/skills --skill xingtu-content-fit`
+
+[星图达人关键词与商单匹配 · xingtu-brief-vocabulary](https://github.com/onefeedapi/skills/tree/main/xingtu-brief-vocabulary)
+
+`npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
+
+[抖音星图带货表现解读 · xingtu-commerce-report](https://github.com/onefeedapi/skills/tree/main/xingtu-commerce-report)
+
+`npx skills add onefeedapi/skills --skill xingtu-commerce-report`
+
+[抖音星图视频完播率复盘 · xingtu-completion-audit](https://github.com/onefeedapi/skills/tree/main/xingtu-completion-audit)
+
+`npx skills add onefeedapi/skills --skill xingtu-completion-audit`
+
+[星图投放保本测算 · sponsor-break-even](https://github.com/onefeedapi/creator-desk/tree/main/sponsor-break-even)
+
+`npx skills add onefeedapi/creator-desk --skill sponsor-break-even`
+
+</details>
+
+<!-- /task-install -->
+
 ## [按粉丝数和预期 CPM 筛选抖音星图达人](examples/workflow/README.zh-CN.md)
 
 [Shortlist Douyin Xingtu creators by followers and CPM](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
