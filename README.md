@@ -105,9 +105,9 @@ python3 -m pip install onefeedapi
 python3 report.py --live "新能源汽车 测评" --max-price 0.004
 ```
 
-仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
+仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。失败请求不扣费，成功返回空列表可能计费，请核对回执。单页样本不能代表全平台。
 
-Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+Each live run creates a new request. Successful empty pages may use credits. Failed requests are free. Check the receipt before running again. Never share credentials or raw customer records in issues.
 
 **[抖音星图达人搜索与筛选](https://onefeedapi.com/zh/answers/douyin-xingtu-api/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=field_note)**
 
