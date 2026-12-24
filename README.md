@@ -159,3 +159,13 @@ Each live run creates a new request. Successful empty pages may use credits. Fai
 找户外测评作者时，先按内容搜「徒步装备」，再单独收窄粉丝区间。保存星图编号，避免把同名账号合并。
 
 Use creator IDs to distinguish namesakes when comparing filtered results.
+
+## [星图达人报价](https://onefeedapi.com/zh/answers/douyin-xingtu-api/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=xingtu-rate-card) · [Xingtu rate cards](https://onefeedapi.com/answers/douyin-xingtu-api/?utm_source=github&utm_medium=referral&utm_campaign=douyin-xingtu-api&utm_content=xingtu-rate-card)
+
+示例 · 预算 5000 元，图文报价 3200 元，视频 5400 元。若需求限定视频，差额是 400 元，不能用图文低价判定符合预算。
+
+Example · For a video brief with a CNY 5,000 cap, a 5,400 video quote is 400 over budget even when the same creator offers a 3,200 photo post.
+
+[查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/xingtu-rate-card/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill xingtu-rate-card`
